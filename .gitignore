@@ -1,0 +1,7 @@
+/.originals/
+/build/
+*.vcd
+*.fst
+*.vvp
+*_sim
+a.out
